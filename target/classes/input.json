@@ -1,0 +1,23 @@
+[
+    {
+        "slug": "/moh/news/covid-update",
+        "title": "COVID-19 Update",
+        "content": "Visit https://moh.gov.sg for details. Contact us at feedback@moh.gov.sg"
+    },
+    {
+        "slug": "/moe/programmes/psle-2024",
+        "title": "PSLE 2024",
+        "content": "For more info visit https://moe.gov.sg. Email us at contact@moe.gov.sg"
+    },
+    {
+        "slug": "/mom/news/employment-act",
+        "title": "Employment Act Update",
+        "content": "Visit https://mom.gov.sg or email hr@mom.gov.sg for queries"
+    },
+    {
+        "slug": "/moh/faqs/vaccination",
+        "title": "Vaccination FAQ",
+        "content": "Email questions to vax@moh.gov.sg"
+    },
+    { "slug": "/invalid-slug", "title": "Bad Page", "content": "No agency here" }
+]
