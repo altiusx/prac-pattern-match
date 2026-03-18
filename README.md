@@ -1,8 +1,12 @@
 # Project
 
 Scenario: Page Validator
+
 Agencies submit page configurations via API. Each page has a slug, title, and content. Your job is to validate and extract information from them.
-json[
+
+```
+
+[
 { "slug": "/moh/news/covid-update", "title": "COVID-19 Update", "content": "Visit https://moh.gov.sg for details. Contact us at feedback@moh.gov.sg" },
 { "slug": "/moe/programmes/psle-2024", "title": "PSLE 2024", "content": "For more info visit https://moe.gov.sg. Email us at contact@moe.gov.sg" },
 { "slug": "/mom/news/employment-act", "title": "Employment Act Update", "content": "Visit https://mom.gov.sg or email hr@mom.gov.sg for queries" },
@@ -16,6 +20,7 @@ json[
 
 **Part 1: Extract agency from slug**
 The agency is the first path segment. Group pages by agency:
+
 ```
 
 MOH: [/moh/news/covid-update, /moh/faqs/vaccination]
@@ -29,6 +34,7 @@ INVALID: [/invalid-slug]
 
 **Part 2: Extract all URLs and emails from content**
 For each agency, list unique URLs and emails found:
+
 ```
 
 MOH: urls=[https://moh.gov.sg], emails=[feedback@moh.gov.sg, vax@moh.gov.sg]
@@ -41,7 +47,8 @@ MOM: urls=[https://mom.gov.sg], emails=[hr@mom.gov.sg]
 
 **Part 3: Validate slugs**
 A valid slug must match `/agency/category/page-name` — exactly 3 path segments, all lowercase, hyphens allowed. Return invalid slugs:
-```
+
+````
 
 Invalid slugs: [/invalid-slug]
 
@@ -49,7 +56,7 @@ Invalid slugs: [/invalid-slug]
 
 ```bash
 mvn compile exec:java
-```
+````
 
 ## Run tests
 
